@@ -2,7 +2,7 @@
 
 * Primary Blue : #3299BB
 * Primary Blue:shadow : #0d7291
-* Primary Orange : #FF9900
+* Primary Orange : #FF9900 || #E6781E
 * Primary Orange:shadow : 
 
 ### Sub Color 
