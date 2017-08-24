@@ -58,21 +58,25 @@
 * header
  * .header
  * .header-tit
- * .header-menu
+ * .header-menu > .menu-item
 
 * footer
  * .footer
- * .footer- 
+ * .footer-info > .info-notice / .info-address / .info-policy
+
 
 * input : input-txt- / input-radio- / input-check- / 
 * label : label-
 
 
-* tab : tabs- / tab-
-* navigation : nav- / nav-menu / 
+* tab
+ * .tabs- > tab-
+* navigation
+ * .nav- > .nav-menu > .menu-item
 
 * button : btn-
-* dropdown : dropdown- / dropdown-menu-
+* dropdown
+ * dropdown- > dropdown-menu
 
 * title : tit-
 * text : txt-
