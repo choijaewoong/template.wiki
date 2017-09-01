@@ -1,11 +1,11 @@
 ### Primary Color 
 
-* Primary Blue : #3299BB
+* Primary Blue : #1d97e2
 * Primary Blue:shadow : #0d7291
-* Primary Orange : #FF9900 || #E6781E
+* Primary Orange : #E59A13 || #E6781E
 * Primary Orange:shadow : 
 
-* Primary Dark : #1d2023
+* Primary Dark : #151d26
 * Primary Dark : #2e3c49
 
 
