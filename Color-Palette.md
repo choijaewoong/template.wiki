@@ -19,6 +19,9 @@
 * Contents Text : #444 || #666
 * Sub Text : #888 || #aaa
 
-* white Text Color : #fafafa
+
+* white Text : #fff
+* white Sub Text: #ddd
+
 
 ### Border Color 
