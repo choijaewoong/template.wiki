@@ -13,7 +13,7 @@
 
 ### Text Color 
 
-* Heading Text : #222 || #333
+* Heading Text : #222 || **#333**
 * Contents Text : #444 || #666
 * Sub Text : #888 || #aaa
 
