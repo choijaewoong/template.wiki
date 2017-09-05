@@ -8,8 +8,6 @@
 * Primary Dark : #151d26
 * Primary Dark : #2e3c49
 
-
-
 ### Sub Color 
 
 
@@ -25,3 +23,15 @@
 
 
 ### Border Color 
+
+
+
+### Button Color (Primary / Secondary )
+
+* Red : #C02942 / #CC333F 
+* Blue : #2196F3 / #1565C0 
+* Green : #7CB342 / #33691E
+* Gray : #607D8B / #37474F
+* Black : #222 / # 444
+* White : #fff / #eee (color: #aaa)
+* Pink : #F48FB1/ #EC407A
