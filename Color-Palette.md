@@ -34,5 +34,5 @@
 * BlueGray : #607D8B / #37474F
 * Gray : #aaa / #777
 * Black : #222 / # 444
-* White : #fff / #eee (color: #aaa)
+* White : #fff / #eee (color: #aaa / border: #ddd)
 * Pink : #F48FB1/ #EC407A
