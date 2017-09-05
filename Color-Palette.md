@@ -28,7 +28,7 @@
 
 ### Button Color (Primary / Secondary )
 
-* Red : #C02942 / #CC333F 
+* Red : #e83737/ #c92e2e
 * Blue : #2196F3 / #1565C0 
 * Green : #7CB342 / #33691E
 * BlueGray : #607D8B / #37474F
