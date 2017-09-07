@@ -77,18 +77,22 @@
   * .footer-info > .info-notice / .info-address / .info-policy
 
 
-* input : input-txt- / input-radio- / input-check- / 
-* label : label-
+* input 
+  * input-wrap
+  * input-txt- / input-radio- / input-check- / 
+* label 
+  * label-
 
 
 * tab
   * .tab-menu > tab-item
 
 * navigation
-  * .nav- > .nav-menu > .nav-item
+  * .nav- > .nav-menu > .menu-item
 
 * link
   * link
+
 * button
   * btn
 
